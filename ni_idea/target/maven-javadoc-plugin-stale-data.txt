@@ -1,0 +1,96 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+@argfile
+-classpath
+'C:/Users/brise/.m2/repository/jakarta/platform/jakarta.jakartaee-api/10.0.0/jakarta.jakartaee-api-10.0.0.jar;C:/Users/brise/.m2/repository/jakarta/platform/jakarta.jakartaee-web-api/10.0.0/jakarta.jakartaee-web-api-10.0.0.jar;C:/Users/brise/.m2/repository/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar;C:/Users/brise/.m2/repository/jakarta/servlet/jsp/jakarta.servlet.jsp-api/3.1.0/jakarta.servlet.jsp-api-3.1.0.jar;C:/Users/brise/.m2/repository/jakarta/el/jakarta.el-api/5.0.1/jakarta.el-api-5.0.1.jar;C:/Users/brise/.m2/repository/jakarta/servlet/jsp/jstl/jakarta.servlet.jsp.jstl-api/3.0.0/jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:/Users/brise/.m2/repository/jakarta/faces/jakarta.faces-api/4.0.1/jakarta.faces-api-4.0.1.jar;C:/Users/brise/.m2/repository/jakarta/ws/rs/jakarta.ws.rs-api/3.1.0/jakarta.ws.rs-api-3.1.0.jar;C:/Users/brise/.m2/repository/jakarta/websocket/jakarta.websocket-api/2.1.0/jakarta.websocket-api-2.1.0.jar;C:/Users/brise/.m2/repository/jakarta/websocket/jakarta.websocket-client-api/2.1.0/jakarta.websocket-client-api-2.1.0.jar;C:/Users/brise/.m2/repository/jakarta/json/jakarta.json-api/2.1.0/jakarta.json-api-2.1.0.jar;C:/Users/brise/.m2/repository/jakarta/json/bind/jakarta.json.bind-api/3.0.0/jakarta.json.bind-api-3.0.0.jar;C:/Users/brise/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar;C:/Users/brise/.m2/repository/jakarta/ejb/jakarta.ejb-api/4.0.1/jakarta.ejb-api-4.0.1.jar;C:/Users/brise/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar;C:/Users/brise/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar;C:/Users/brise/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar;C:/Users/brise/.m2/repository/jakarta/interceptor/jakarta.interceptor-api/2.1.0/jakarta.interceptor-api-2.1.0.jar;C:/Users/brise/.m2/repository/jakarta/enterprise/jakarta.enterprise.cdi-api/4.0.1/jakarta.enterprise.cdi-api-4.0.1.jar;C:/Users/brise/.m2/repository/jakarta/enterprise/jakarta.enterprise.lang-model/4.0.1/jakarta.enterprise.lang-model-4.0.1.jar;C:/Users/brise/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar;C:/Users/brise/.m2/repository/jakarta/authentication/jakarta.authentication-api/3.0.0/jakarta.authentication-api-3.0.0.jar;C:/Users/brise/.m2/repository/jakarta/security/enterprise/jakarta.security.enterprise-api/3.0.0/jakarta.security.enterprise-api-3.0.0.jar;C:/Users/brise/.m2/repository/jakarta/jms/jakarta.jms-api/3.1.0/jakarta.jms-api-3.1.0.jar;C:/Users/brise/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.0/jakarta.activation-api-2.1.0.jar;C:/Users/brise/.m2/repository/jakarta/mail/jakarta.mail-api/2.1.0/jakarta.mail-api-2.1.0.jar;C:/Users/brise/.m2/repository/jakarta/resource/jakarta.resource-api/2.1.0/jakarta.resource-api-2.1.0.jar;C:/Users/brise/.m2/repository/jakarta/authorization/jakarta.authorization-api/2.1.0/jakarta.authorization-api-2.1.0.jar;C:/Users/brise/.m2/repository/jakarta/batch/jakarta.batch-api/2.1.1/jakarta.batch-api-2.1.1.jar'
+-encoding
+'UTF-8'
+-protected
+-sourcepath
+'C:/Users/brise/OneDrive/Documentos/NetBeansProjects/ni_idea/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/brise/OneDrive/Documentos/NetBeansProjects/ni_idea/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'ni_idea-1.0-SNAPSHOT 1.0-SNAPSHOT API'
+-linkoffline
+'https://docs.oracle.com/en/java/javase/11/docs/api' 'C:/Users/brise/OneDrive/Documentos/NetBeansProjects/ni_idea/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'ni_idea-1.0-SNAPSHOT 1.0-SNAPSHOT API'
+tics.itess
+tics.itess.resources
+'C:/Users/brise/OneDrive/Documentos/NetBeansProjects/ni_idea/src/main/java/Alumno.java'
+'C:/Users/brise/OneDrive/Documentos/NetBeansProjects/ni_idea/src/main/java/FJMP.java'
+'C:/Users/brise/OneDrive/Documentos/NetBeansProjects/ni_idea/src/main/java/Logro.java'
+'C:/Users/brise/OneDrive/Documentos/NetBeansProjects/ni_idea/src/main/java/Observador.java'
+'C:/Users/brise/OneDrive/Documentos/NetBeansProjects/ni_idea/src/main/java/Portafolio.java'
+'C:/Users/brise/OneDrive/Documentos/NetBeansProjects/ni_idea/src/main/java/Usuario.java'
+C:\Users\brise\.m2\repository\jakarta\platform\jakarta.jakartaee-api\10.0.0\jakarta.jakartaee-api-10.0.0.jar = 1759502530102
+C:\Users\brise\.m2\repository\jakarta\platform\jakarta.jakartaee-web-api\10.0.0\jakarta.jakartaee-web-api-10.0.0.jar = 1759502532655
+C:\Users\brise\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.0.0\jakarta.servlet-api-6.0.0.jar = 1759502531076
+C:\Users\brise\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\3.1.0\jakarta.servlet.jsp-api-3.1.0.jar = 1759502532908
+C:\Users\brise\.m2\repository\jakarta\el\jakarta.el-api\5.0.1\jakarta.el-api-5.0.1.jar = 1759502530230
+C:\Users\brise\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar = 1759502531082
+C:\Users\brise\.m2\repository\jakarta\faces\jakarta.faces-api\4.0.1\jakarta.faces-api-4.0.1.jar = 1759502532237
+C:\Users\brise\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\3.1.0\jakarta.ws.rs-api-3.1.0.jar = 1759502532312
+C:\Users\brise\.m2\repository\jakarta\websocket\jakarta.websocket-api\2.1.0\jakarta.websocket-api-2.1.0.jar = 1759502531725
+C:\Users\brise\.m2\repository\jakarta\websocket\jakarta.websocket-client-api\2.1.0\jakarta.websocket-client-api-2.1.0.jar = 1759502533644
+C:\Users\brise\.m2\repository\jakarta\json\jakarta.json-api\2.1.0\jakarta.json-api-2.1.0.jar = 1759502533558
+C:\Users\brise\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.0\jakarta.json.bind-api-3.0.0.jar = 1759502533277
+C:\Users\brise\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar = 1759502533276
+C:\Users\brise\.m2\repository\jakarta\ejb\jakarta.ejb-api\4.0.1\jakarta.ejb-api-4.0.1.jar = 1759502533047
+C:\Users\brise\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar = 1759502533807
+C:\Users\brise\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar = 1759502533436
+C:\Users\brise\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar = 1759502533460
+C:\Users\brise\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.1.0\jakarta.interceptor-api-2.1.0.jar = 1759502533931
+C:\Users\brise\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.0.1\jakarta.enterprise.cdi-api-4.0.1.jar = 1759502533637
+C:\Users\brise\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.0.1\jakarta.enterprise.lang-model-4.0.1.jar = 1759502534383
+C:\Users\brise\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar = 1759502533976
+C:\Users\brise\.m2\repository\jakarta\authentication\jakarta.authentication-api\3.0.0\jakarta.authentication-api-3.0.0.jar = 1759502534824
+C:\Users\brise\.m2\repository\jakarta\security\enterprise\jakarta.security.enterprise-api\3.0.0\jakarta.security.enterprise-api-3.0.0.jar = 1759502534009
+C:\Users\brise\.m2\repository\jakarta\jms\jakarta.jms-api\3.1.0\jakarta.jms-api-3.1.0.jar = 1759502534196
+C:\Users\brise\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar = 1759502534123
+C:\Users\brise\.m2\repository\jakarta\mail\jakarta.mail-api\2.1.0\jakarta.mail-api-2.1.0.jar = 1759502534412
+C:\Users\brise\.m2\repository\jakarta\resource\jakarta.resource-api\2.1.0\jakarta.resource-api-2.1.0.jar = 1759502534257
+C:\Users\brise\.m2\repository\jakarta\authorization\jakarta.authorization-api\2.1.0\jakarta.authorization-api-2.1.0.jar = 1759502534928
+C:\Users\brise\.m2\repository\jakarta\batch\jakarta.batch-api\2.1.1\jakarta.batch-api-2.1.1.jar = 1759502535938
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\src\main\java\Alumno.java = 1759503022208
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\src\main\java\FJMP.java = 1759509784760
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\src\main\java\Logro.java = 1759509125409
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\src\main\java\Observador.java = 1759509784435
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\src\main\java\Portafolio.java = 1759509784548
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\src\main\java\Usuario.java = 1759509784644
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\src\main\java = 1759509469854
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\allclasses-index.html = 1759509854979
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\allpackages-index.html = 1759509854990
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\Alumno.html = 1759509854531
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\element-list = 1759509854743
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\FJMP.html = 1759509854575
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\help-doc.html = 1759509855059
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\index-all.html = 1759509855014
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\index.html = 1759509854955
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\Logro.html = 1759509854636
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\member-search-index.js = 1759509854997
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\module-search-index.js = 1759509854993
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\Observador.html = 1759509854680
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\overview-summary.html = 1759509855043
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\overview-tree.html = 1759509854952
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\package-search-index.js = 1759509854994
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\package-summary.html = 1759509854757
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\package-tree.html = 1759509854769
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\package-use.html = 1759509854884
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\Portafolio.html = 1759509854714
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\search.html = 1759509855018
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\tag-search-index.js = 1759509854997
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\type-search-index.js = 1759509854995
+C:\Users\brise\OneDrive\Documentos\NetBeansProjects\ni_idea\target\reports\apidocs\Usuario.html = 1759509854741
